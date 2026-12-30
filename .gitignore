@@ -1,0 +1,7 @@
+*.blend
+*.blend1
+*.glb
+index.backup.html
+renders/
+.DS_Store
+Thumbs.db
